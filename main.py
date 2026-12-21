@@ -4,7 +4,8 @@ The cat reframes a deliberate shove as helpful decision-making:
 the object was already teetering on the edge, gravity did the
 official work, and the cat merely nudged the paperwork along.
 That bureaucratic deflection is the joke — total innocence,
-delivered like an office memo.
+delivered like an office memo. Revision: tightened the setup so
+the paperwork punchline lands as the very last beat.
 """
 
 import os
